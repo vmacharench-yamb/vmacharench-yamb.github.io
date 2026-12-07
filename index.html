@@ -1,0 +1,1168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妖精仓库_妖精主题视频合集_奇幻短片与动画条目库</title>
+<meta name="description" content="妖精仓库是一个专注妖精题材视频的内容库，收录奇幻短片、妖精动画、民俗志怪影像与创作者访谈，按类型与更新节奏整理条目，适合奇幻爱好者与动画观众按需挑选。">
+<meta name="keywords" content="妖精动画,奇幻短片,民俗志怪,精灵题材,志怪影像">
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-2:#3c4858;
+  --ink-3:#6b7888;
+  --line:#e2e6ee;
+  --line-2:#eef1f6;
+  --bg:#f6f7fb;
+  --panel:#ffffff;
+  --brand:#2f6b5e;
+  --brand-2:#3f8a78;
+  --brand-soft:#e7f2ee;
+  --accent:#c2683a;
+  --accent-soft:#fbeee6;
+  --gold:#b78a2c;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 1px 2px rgba(20,30,45,.05),0 8px 24px rgba(20,30,45,.06);
+  --shadow-s:0 1px 2px rgba(20,30,45,.06);
+  --maxw:1320px;
+  --ann-h:38px;
+  --head-h:62px;
+  --sticky:calc(var(--ann-h) + var(--head-h));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,#22483f,#2f6b5e 55%,#3f8a78);
+  color:#eaf5f1;font-size:13px;
+  letter-spacing:.2px;
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;width:100%}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:#8fe0c6;flex:0 0 auto;
+  box-shadow:0 0 0 3px rgba(143,224,198,.22);
+}
+.announce strong{color:#fff;font-weight:600}
+.announce .more{margin-left:auto;color:#bfe6da;white-space:nowrap;font-size:12.5px}
+.announce .more:hover{color:#fff}
+
+/* ============ 吸顶页头 ============ */
+.site-head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+}
+.site-head .wrap{display:flex;align-items:center;gap:22px;height:100%}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{width:34px;height:34px;flex:0 0 auto}
+.brand-text{font-size:18px;font-weight:800;letter-spacing:1px;color:var(--brand)}
+.brand-sub{font-size:10.5px;color:var(--ink-3);letter-spacing:2px;display:block;line-height:1;margin-top:2px}
+.head-nav{display:flex;gap:4px;align-items:center;flex-wrap:nowrap;overflow:hidden}
+.head-nav a{
+  padding:7px 11px;border-radius:8px;font-size:14px;color:var(--ink-2);white-space:nowrap;
+}
+.head-nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:8px}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:5px 12px;min-width:190px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:13.5px;width:100%;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa5b3}
+.search-box svg{flex:0 0 auto;color:var(--ink-3)}
+.btn-ghost{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:6px 13px;border-radius:999px;font-size:13px;
+}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand)}
+.btn-solid{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;
+  padding:6px 14px;border-radius:999px;font-size:13px;
+}
+.btn-solid:hover{background:var(--brand-2);border-color:var(--brand-2)}
+
+/* ============ 布局 ============ */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.portal{
+  display:grid;
+  grid-template-columns:176px minmax(0,1fr) 246px;
+  gap:26px;
+  padding:26px 0 60px;
+  align-items:start;
+}
+.portal > *{min-width:0}
+section[id],div[id]{scroll-margin-top:calc(var(--sticky) + 14px)}
+
+/* ============ 首屏 ============ */
+.hero-wrap{padding:0 0 6px}
+.hero{
+  position:relative;overflow:hidden;
+  border-radius:20px;
+  background:
+    radial-gradient(120% 140% at 88% 8%,#e7f2ee 0%,rgba(231,242,238,0) 58%),
+    linear-gradient(160deg,#ffffff 0%,#f2f6f4 100%);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+  padding:34px 34px 30px;
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:28px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:1.4px;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:4px 12px;margin-bottom:14px;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,46px);
+  letter-spacing:2px;color:#173029;
+  margin-bottom:12px;
+}
+.hero h1 .accent{color:var(--brand-2)}
+.hero-lead{font-size:15.5px;color:var(--ink-2);max-width:46ch;margin-bottom:18px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.hero-actions a{
+  padding:9px 20px;border-radius:999px;font-size:14px;font-weight:600;
+  border:1px solid transparent;transition:.16s;
+}
+.hero-actions .primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,107,94,.24)}
+.hero-actions .primary:hover{background:var(--brand-2)}
+.hero-actions .secondary{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.hero-actions .secondary:hover{border-color:var(--brand-2);color:var(--brand)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div{line-height:1.2}
+.hero-stats b{display:block;font-size:20px;color:var(--brand);letter-spacing:.5px}
+.hero-stats span{font-size:12px;color:var(--ink-3)}
+.hero-art{position:relative;display:flex;justify-content:center}
+.hero-art svg{width:100%;max-width:360px;height:auto}
+
+/* ============ 通用板块 ============ */
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-s);
+}
+.block{margin-bottom:26px}
+.block-head{
+  display:flex;align-items:flex-end;gap:14px;margin-bottom:14px;
+}
+.block-head h2{
+  font-size:20px;letter-spacing:.6px;position:relative;padding-left:12px;
+}
+.block-head h2::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:4px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand));
+}
+.block-head .desc{font-size:13px;color:var(--ink-3);margin-left:auto;text-align:right}
+.section-lead{font-size:14px;color:var(--ink-3);margin:-6px 0 16px}
+
+/* 概览 */
+.overview{
+  padding:24px 26px;
+  font-size:14.6px;color:var(--ink-2);line-height:1.85;
+}
+.overview p:last-child{margin-bottom:0}
+.overview .kw{color:var(--brand);font-weight:600}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#d5e4de}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e9eef2}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-badge{
+  position:absolute;left:10px;top:10px;
+  background:rgba(28,36,48,.78);color:#fff;font-size:11.5px;
+  padding:3px 9px;border-radius:999px;letter-spacing:.4px;backdrop-filter:blur(4px);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;letter-spacing:.2px}
+.card-body h3 a:hover{color:var(--brand)}
+.card-desc{font-size:13px;color:var(--ink-3);line-height:1.65;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;color:var(--ink-2);background:var(--bg);
+  border:1px solid var(--line-2);border-radius:6px;padding:2px 8px;
+}
+.tag.brand{background:var(--brand-soft);border-color:transparent;color:var(--brand)}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:12px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:9px;
+}
+.hot{color:var(--accent);font-weight:600}
+
+/* 更新列表 */
+.update-list{display:flex;flex-direction:column}
+.update-item{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;
+  gap:14px;align-items:center;
+  padding:12px 16px;border-bottom:1px solid var(--line-2);
+}
+.update-item:last-child{border-bottom:0}
+.update-time{
+  font-size:12px;color:var(--ink-3);background:var(--bg);border-radius:6px;
+  text-align:center;padding:4px 0;letter-spacing:.3px;
+}
+.update-item h4{font-size:14.5px;font-weight:600;margin-bottom:2px}
+.update-item p{font-size:12.8px;color:var(--ink-3);margin:0}
+.update-type{
+  font-size:11.5px;color:var(--brand);background:var(--brand-soft);
+  padding:2px 9px;border-radius:999px;white-space:nowrap;
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  display:block;padding:15px 16px;border-radius:var(--radius-s);
+  background:var(--panel);border:1px solid var(--line);transition:.16s;
+}
+.cat:hover{border-color:var(--brand-2);background:#fbfdfc}
+.cat b{display:block;font-size:14.5px;margin-bottom:3px}
+.cat span{font-size:12px;color:var(--ink-3)}
+
+/* 深度解析 */
+.deep{
+  padding:26px 28px;font-size:14.8px;color:var(--ink-2);line-height:1.88;
+}
+.deep h3{
+  font-size:16.5px;color:var(--ink);margin:22px 0 10px;padding-left:11px;
+  border-left:3px solid var(--brand-2);
+}
+.deep h3:first-child{margin-top:0}
+.deep ul{margin:0 0 12px;padding-left:2px}
+.deep ul li{
+  position:relative;padding-left:16px;margin-bottom:6px;font-size:14.2px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;
+  border-radius:50%;background:var(--brand-2);
+}
+.deep .compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 16px;
+}
+.deep .compare div{
+  background:var(--bg);border:1px solid var(--line-2);border-radius:var(--radius-s);
+  padding:13px 15px;font-size:13.5px;
+}
+.deep .compare b{display:block;color:var(--brand);font-size:13.5px;margin-bottom:4px}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{
+  position:relative;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-s);padding:16px 16px 16px 54px;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:15px;top:15px;
+  width:26px;height:26px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);
+  font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.step h4{font-size:14.5px;margin-bottom:4px}
+.step p{font-size:13px;color:var(--ink-3);margin:0}
+
+/* FAQ */
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  margin-bottom:10px;overflow:hidden;
+}
+.faq summary{
+  list-style:none;cursor:pointer;padding:14px 42px 14px 16px;position:relative;
+  font-size:14.5px;font-weight:600;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  font-size:18px;color:var(--brand-2);font-weight:400;line-height:1;
+}
+.faq details[open] summary::after{content:"−"}
+.faq details[open] summary{border-bottom:1px solid var(--line-2)}
+.faq .ans{padding:13px 16px 15px;font-size:13.8px;color:var(--ink-2);line-height:1.8;margin:0}
+
+/* 评论 */
+.comment-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 15px;
+}
+.comment-top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;letter-spacing:.5px;
+}
+.comment-top b{font-size:13px;font-weight:600}
+.comment-top .time{font-size:11.5px;color:#a4aeba;margin-left:auto}
+.comment p{font-size:13.3px;color:var(--ink-2);margin:0;line-height:1.72}
+.comment .ref{color:var(--brand);font-weight:600}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news{
+  display:grid;grid-template-columns:104px minmax(0,1fr);gap:13px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:11px;align-items:start;
+}
+.news img{width:104px;height:78px;object-fit:cover;border-radius:7px}
+.news h4{font-size:14px;margin-bottom:4px}
+.news h4 a:hover{color:var(--brand)}
+.news .date{font-size:11.5px;color:var(--ink-3);margin-bottom:3px;letter-spacing:.3px}
+.news p{font-size:12.6px;color:var(--ink-3);margin:0;line-height:1.6}
+
+/* 相关推荐 标签索引 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:9px}
+.reco-tags a{
+  font-size:13px;padding:7px 14px;border-radius:999px;
+  background:var(--panel);border:1px solid var(--line);color:var(--ink-2);
+  transition:.15s;
+}
+.reco-tags a:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+
+/* 榜单 */
+.rank{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;padding:18px 22px}
+.rank-item{display:flex;align-items:center;gap:11px;padding:7px 0;border-bottom:1px dashed var(--line-2)}
+.rank-no{
+  font-size:13px;font-weight:800;color:#b6c2ce;width:20px;flex:0 0 auto;font-style:italic;
+}
+.rank-item:nth-child(1) .rank-no{color:var(--accent)}
+.rank-item:nth-child(2) .rank-no{color:var(--gold)}
+.rank-item:nth-child(3) .rank-no{color:var(--brand-2)}
+.rank-item b{font-size:14px;font-weight:600}
+.rank-item span{font-size:12px;color:var(--ink-3);margin-left:auto;white-space:nowrap}
+
+/* 时间线 */
+.timeline{padding:20px 24px 8px;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:37px;top:26px;bottom:24px;width:2px;background:var(--line);
+}
+.tl-item{position:relative;padding-left:34px;margin-bottom:18px}
+.tl-item::before{
+  content:"";position:absolute;left:2px;top:5px;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.tl-item b{display:block;font-size:11.5px;color:var(--brand);letter-spacing:.5px;margin-bottom:2px}
+.tl-item h4{font-size:14.5px;margin-bottom:2px}
+.tl-item p{font-size:13px;color:var(--ink-3);margin:0}
+
+/* ============ 侧栏 ============ */
+.side{display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(var(--sticky) + 20px)}
+.side-box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.side-title{
+  font-size:13.5px;font-weight:700;letter-spacing:.8px;padding:11px 15px;
+  border-bottom:1px solid var(--line-2);background:#fbfcfd;color:var(--ink);
+}
+.side-body{padding:12px 15px}
+.channel-nav li a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:7px 0;font-size:13.5px;color:var(--ink-2);border-bottom:1px dashed var(--line-2);
+}
+.channel-nav li:last-child a{border-bottom:0}
+.channel-nav li a:hover{color:var(--brand)}
+.channel-nav .cnt{font-size:11.5px;color:#a4aeba}
+.hot-list li{display:flex;gap:9px;padding:7px 0;font-size:13.3px;align-items:baseline}
+.hot-list .n{font-size:12px;font-weight:800;color:var(--brand-2);font-style:italic;flex:0 0 16px}
+.hot-list a:hover{color:var(--brand)}
+.side-note{font-size:12.2px;color:var(--ink-3);line-height:1.7;margin:0}
+
+/* 结果提示 */
+.no-result{
+  display:none;padding:22px;text-align:center;font-size:13.5px;color:var(--ink-3);
+  background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius-s);
+}
+.no-result.show{display:block}
+.is-hidden{display:none !important}
+
+/* ============ 页尾 ============ */
+.site-foot{
+  background:#182430;color:#b9c5d1;margin-top:20px;font-size:13px;
+}
+.foot-main{
+  max-width:var(--maxw);margin:0 auto;padding:40px 22px 26px;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;
+}
+.foot-brand .brand-text{color:#eaf5f1;font-size:17px}
+.foot-brand p{font-size:12.6px;line-height:1.8;color:#8d9dac;margin:12px 0 0;max-width:30ch}
+.foot-col h4{font-size:13px;color:#dbe6ef;margin-bottom:11px;letter-spacing:.8px}
+.foot-col li{margin-bottom:7px}
+.foot-col a{font-size:12.6px;color:#8d9dac}
+.foot-col a:hover{color:#8fe0c6}
+.foot-bottom{
+  border-top:1px solid #26333f;padding:15px 22px;
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;
+  font-size:12px;color:#728291;justify-content:space-between;
+}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .portal{grid-template-columns:160px minmax(0,1fr);}
+  .side{display:none}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .head-nav{display:none}
+  .hero{grid-template-columns:1fr;padding:28px}
+  .hero-art{order:-1;max-width:300px;margin:0 auto}
+  .news-list{grid-template-columns:1fr}
+  .rank{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .portal{grid-template-columns:1fr;gap:20px}
+  .portal > .left-col{order:-1}
+  .channel-nav{display:flex;flex-wrap:wrap;gap:6px}
+  .channel-nav li a{
+    border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;gap:6px;
+    background:#fff;
+  }
+  .channel-nav .cnt{display:none}
+  .side-box .side-body{padding:10px 14px}
+  .foot-main{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  .wrap{padding:0 15px}
+  .search-box{display:none}
+  .hero{padding:22px 18px;border-radius:16px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .comment-list{grid-template-columns:1fr}
+  .deep .compare{grid-template-columns:1fr}
+  .update-item{grid-template-columns:minmax(0,1fr) auto;gap:8px 10px}
+  .update-time{grid-row:1;justify-self:start;padding:2px 8px;font-size:11px}
+  .news{grid-template-columns:84px minmax(0,1fr)}
+  .news img{width:84px;height:66px}
+  .announce{font-size:12px}
+  .announce .more{display:none}
+  .foot-main{grid-template-columns:1fr;gap:22px;padding:30px 15px 20px}
+  .foot-bottom{padding:14px 15px}
+  .overview,.deep{padding:20px 18px}
+  .rank{padding:14px 16px}
+  .timeline{padding:18px 16px 4px}
+  .timeline::before{left:29px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" role="region" aria-label="站内更新公告">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span><strong>本周新增 14 条妖精档案</strong> · 秋季志怪短片单元已上线 6 部</span>
+    <a class="more" href="#updates">查看更新清单 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="妖精仓库 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="妖精仓库图形标志">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#3f8a78"/><stop offset="1" stop-color="#2f6b5e"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lg1)"/>
+        <path d="M20 8.5c3.6 3.1 6.2 6.2 6.2 10a6.2 6.2 0 0 1-12.4 0c0-3.8 2.6-6.9 6.2-10z" fill="#e7f2ee"/>
+        <circle cx="17.4" cy="19.4" r="1.5" fill="#2f6b5e"/>
+        <circle cx="22.6" cy="19.4" r="1.5" fill="#2f6b5e"/>
+        <path d="M13 29.5h14" stroke="#8fe0c6" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <span class="brand-text">妖精仓库</span>
+        <span class="brand-sub">FAIRY ARCHIVE</span>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="主题导航">
+      <a href="#featured">精选条目</a>
+      <a href="#updates">最新更新</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">问答</a>
+      <a href="#comments">评论</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="siteSearch" type="search" placeholder="搜索条目 / 类型" aria-label="站内搜索条目或类型">
+      </div>
+      <a class="btn-solid" href="#featured">开始浏览</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <div class="wrap hero-wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <span class="hero-eyebrow">妖精题材影像 · 条目化整理</span>
+        <h1 id="hero-title">妖精仓库</h1>
+        <p class="hero-lead">收录奇幻短片、妖精动画、民俗志怪影像与创作者访谈，按类型、篇幅与观看门槛整理条目，帮你在成堆的妖精作品中先找到值得投入时间的那一部。</p>
+        <div class="hero-actions">
+          <a class="primary" href="#featured">浏览精选条目</a>
+          <a class="secondary" href="#cats">按类型筛选</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,246</b><span>已收录条目</span></div>
+          <div><b>38</b><span>妖精类型标签</span></div>
+          <div><b>每周 2 次</b><span>更新频率</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 360 320" role="img" aria-label="妖精仓库主题插画：林间档案架与微光精灵">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e7f2ee"/><stop offset="1" stop-color="#f6fbf9"/>
+            </linearGradient>
+            <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3f8a78"/><stop offset="1" stop-color="#2f6b5e"/>
+            </linearGradient>
+            <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#ffd9a8" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect x="0" y="0" width="360" height="320" rx="18" fill="url(#sky)"/>
+          <circle cx="286" cy="66" r="52" fill="url(#glow)"/>
+          <circle cx="286" cy="66" r="20" fill="#ffe3bb"/>
+          <!-- 档案架 -->
+          <g stroke="#c7d8d2" stroke-width="2">
+            <rect x="44" y="150" width="272" height="14" rx="4" fill="#ffffff"/>
+            <rect x="44" y="212" width="272" height="14" rx="4" fill="#ffffff"/>
+            <rect x="44" y="274" width="272" height="14" rx="4" fill="#ffffff"/>
+            <rect x="52" y="88" width="8" height="190" fill="#dbe8e3" stroke="none"/>
+            <rect x="300" y="88" width="8" height="190" fill="#dbe8e3" stroke="none"/>
+          </g>
+          <!-- 档案册 -->
+          <g>
+            <rect x="72" y="108" width="26" height="42" rx="3" fill="url(#leaf)"/>
+            <rect x="104" y="98" width="22" height="52" rx="3" fill="#7fc0ae"/>
+            <rect x="132" y="112" width="28" height="38" rx="3" fill="#c9e3da"/>
+            <rect x="168" y="102" width="20" height="48" rx="3" fill="#3f8a78"/>
+            <rect x="196" y="116" width="30" height="34" rx="3" fill="#9ed3c4"/>
+            <rect x="234" y="106" width="22" height="44" rx="3" fill="#2f6b5e"/>
+            <rect x="264" y="118" width="24" height="32" rx="3" fill="#c9e3da"/>
+            <rect x="78" y="172" width="30" height="40" rx="3" fill="#9ed3c4"/>
+            <rect x="116" y="180" width="22" height="32" rx="3" fill="#2f6b5e"/>
+            <rect x="146" y="168" width="26" height="44" rx="3" fill="#7fc0ae"/>
+            <rect x="180" y="178" width="20" height="34" rx="3" fill="#c9e3da"/>
+            <rect x="208" y="170" width="28" height="42" rx="3" fill="#3f8a78"/>
+            <rect x="244" y="184" width="22" height="28" rx="3" fill="#9ed3c4"/>
+            <rect x="274" y="172" width="18" height="40" rx="3" fill="#7fc0ae"/>
+            <rect x="82" y="234" width="24" height="40" rx="3" fill="#2f6b5e"/>
+            <rect x="114" y="242" width="26" height="32" rx="3" fill="#c9e3da"/>
+            <rect x="148" y="230" width="22" height="44" rx="3" fill="#7fc0ae"/>
+            <rect x="178" y="240" width="28" height="34" rx="3" fill="#3f8a78"/>
+            <rect x="214" y="232" width="20" height="42" rx="3" fill="#9ed3c4"/>
+            <rect x="242" y="244" width="26" height="30" rx="3" fill="#c9e3da"/>
+            <rect x="276" y="236" width="18" height="38" rx="3" fill="#2f6b5e"/>
+          </g>
+          <!-- 微光精灵 -->
+          <g>
+            <circle cx="96" cy="72" r="13" fill="#fff4e2"/>
+            <circle cx="96" cy="72" r="6" fill="#ffd9a8"/>
+            <path d="M96 52c5 4 5 10 0 14-5-4-5-10 0-14z" fill="#9ed3c4"/>
+            <path d="M78 80c6-2 11 1 12 7-6 2-11-1-12-7z" fill="#9ed3c4"/>
+            <path d="M114 80c-6-2-11 1-12 7 6 2 11-1 12-7z" fill="#9ed3c4"/>
+          </g>
+          <g opacity=".8">
+            <circle cx="248" cy="44" r="4" fill="#ffd9a8"/>
+            <circle cx="196" cy="58" r="3" fill="#9ed3c4"/>
+            <circle cx="60" cy="130" r="3.5" fill="#7fc0ae"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+  </div>
+
+  <!-- 主体三栏 -->
+  <div class="wrap portal">
+
+    <!-- 左频道栏 -->
+    <aside class="left-col" aria-label="频道索引">
+      <div class="side-box">
+        <div class="side-title">频道索引</div>
+        <div class="side-body">
+          <ul class="channel-nav">
+            <li><a href="#cats">妖精动画<span class="cnt">386</span></a></li>
+            <li><a href="#cats">志怪短片<span class="cnt">214</span></a></li>
+            <li><a href="#cats">民俗影像<span class="cnt">168</span></a></li>
+            <li><a href="#cats">精灵剧场版<span class="cnt">92</span></a></li>
+            <li><a href="#cats">定格与手作<span class="cnt">77</span></a></li>
+            <li><a href="#cats">创作者访谈<span class="cnt">64</span></a></li>
+            <li><a href="#cats">配乐与声音<span class="cnt">48</span></a></li>
+            <li><a href="#cats">设定考据<span class="cnt">121</span></a></li>
+            <li><a href="#cats">节日特辑<span class="cnt">36</span></a></li>
+            <li><a href="#cats">新人试作<span class="cnt">40</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 中主内容 -->
+    <div class="main-col">
+
+      <!-- 1. 领域概览 -->
+      <section class="block" id="overview" aria-labelledby="h-overview">
+        <div class="block-head">
+          <h2 id="h-overview">妖精影像领域概览</h2>
+        </div>
+        <div class="panel overview">
+          <p><span class="kw">妖精仓库</span>所整理的“妖精影像”，并不是单一类型，而是围绕非人精怪形象展开的一整片创作地带。它至少包含四条明显不同的支流：其一是妖精动画，以长篇或系列剧集塑造有名字、有性格的精灵角色，观众跟着角色成长；其二是志怪短片，多在 8—25 分钟之间，用一个完整事件讲清某种精怪的来历与规则；其三是民俗影像，把地方传说、祭祀仪式与田野记录拍成纪实向内容；其四是定格与手作，用黏土、纸偶、木偶等实体材料做出精怪的质感。四条支流的观看预期完全不同，混在一起比较容易失望。</p>
+          <p>近两年值得注意的变化有三点。第一，志怪短片的产量明显上升，尤其集中在秋季档，题材从狐、鹿、水鬼扩展到器物成精与山林守灵，篇幅更短但结构更完整。第二，精灵剧场版开始出现中低成本制作，画面不再追求满屏特效，转而用环境音与长镜头营造距离感，反而更适合大屏观看。第三，民俗影像与虚构作品之间的界限变得模糊，部分创作者会先拍一段田野素材，再嫁接虚构叙事，形成半纪录的混合形态。这类作品在妖精仓库里单独标记为“混合纪实”，便于区分。</p>
+          <p>如果你刚开始接触这个领域，建议先确定自己想看的是“角色陪伴”还是“一次性的怪谈体验”。前者从系列动画入手更顺，后者从志怪短片单元切入更省时间。无论哪条路径，留意作品对精怪规则的处理是否自洽——规则清楚的作品，通常比只靠造型取胜的作品更耐看。</p>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="block" id="featured" aria-labelledby="h-featured">
+        <div class="block-head">
+          <h2 id="h-featured">精选条目推荐</h2>
+          <span class="desc">按近期讨论度与完成度排序</span>
+        </div>
+        <div class="card-grid">
+
+          <article class="card" data-search="雾岭灯守 志怪短片 山林 守灵 民俗">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/yaojing-wuling01/400/300" width="400" height="300" loading="lazy" alt="雾岭灯守 志怪短片中山林守灵的夜景画面">
+              <span class="card-badge">志怪短片</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">雾岭灯守</a></h3>
+              <p class="card-desc">18 分钟单集，讲一名守灯人每年霜降要在山脊点七盏灯，少一盏就会有人迷路。全片几乎不用配乐，靠风声与脚步推进，结尾的处理克制得少见。</p>
+              <div class="card-tags">
+                <span class="tag brand">山林精怪</span>
+                <span class="tag">守灵</span>
+                <span class="tag">单集短片</span>
+              </div>
+              <div class="card-meta"><span>评分 8.6</span><span class="hot">近 7 日 +2,140 收藏</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="纸偶狐嫁 定格 手作 纸偶 婚礼 民俗">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/yaojing-zhioa02/400/300" width="400" height="300" loading="lazy" alt="纸偶狐嫁 定格动画里的纸偶婚嫁场景">
+              <span class="card-badge">定格手作</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">纸偶狐嫁</a></h3>
+              <p class="card-desc">全片用宣纸与竹篾制作的纸偶拍摄，共 4,100 帧。故事取自北方狐嫁传说，但把视角放在被借屋的普通人家，婚队经过时的灯光处理很讲究。</p>
+              <div class="card-tags">
+                <span class="tag brand">定格动画</span>
+                <span class="tag">狐嫁传说</span>
+                <span class="tag">纸偶</span>
+              </div>
+              <div class="card-meta"><span>评分 8.9</span><span class="hot">近 7 日 +3,006 收藏</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="林间登记处 妖精动画 系列 精灵 登记 日常">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/yaojing-dengji03/400/300" width="400" height="300" loading="lazy" alt="林间登记处 妖精动画系列中的精灵登记窗口">
+              <span class="card-badge">妖精动画</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">林间登记处</a></h3>
+              <p class="card-desc">12 集系列动画，设定是山林里的精怪要定期到登记处报备形态与栖息地。每集一个精灵来办事，用日常窗口剧的结构把世界观慢慢铺开。</p>
+              <div class="card-tags">
+                <span class="tag brand">系列动画</span>
+                <span class="tag">日常向</span>
+                <span class="tag">世界观</span>
+              </div>
+              <div class="card-meta"><span>已更新 12 集</span><span class="hot">追番 4.8 万</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="水鬼考 民俗影像 田野 水鬼 记录 传说">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/yaojing-shuigui04/400/300" width="400" height="300" loading="lazy" alt="水鬼考 民俗影像中沿河村落的水边记录画面">
+              <span class="card-badge">民俗影像</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">水鬼考</a></h3>
+              <p class="card-desc">沿三条河流走访十二个村落，记录各地对“水鬼”称呼与禁忌的差异。没有虚构段落，但受访者讲述的细节比很多恐怖片更有压迫感。</p>
+              <div class="card-tags">
+                <span class="tag brand">田野记录</span>
+                <span class="tag">水鬼</span>
+                <span class="tag">地方传说</span>
+              </div>
+              <div class="card-meta"><span>评分 8.4</span><span class="hot">长评 216 篇</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="器物成精 志怪短片 器物 成精 单元剧">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/yaojing-qiwu05/400/300" width="400" height="300" loading="lazy" alt="器物成精 志怪短片单元中的旧器物特写">
+              <span class="card-badge">志怪短片</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">器物成精</a></h3>
+              <p class="card-desc">由 6 支独立短片组成的单元，分别讲旧镜、铜锁、陶罐、算盘、茶盏与门环。每支 12 分钟左右，共用一套“物久生灵”的规则，适合连着看。</p>
+              <div class="card-tags">
+                <span class="tag brand">单元剧</span>
+                <span class="tag">器物精</span>
+                <span class="tag">短篇集</span>
+              </div>
+              <div class="card-meta"><span>6 支已上线</span><span class="hot">完播率 71%</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-search="精灵剧场版 山雾来客 剧场版 精灵 长片">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/yaojing-shanwu06/400/300" width="400" height="300" loading="lazy" alt="山雾来客 精灵剧场版中的山雾与来客剪影">
+              <span class="card-badge">精灵剧场版</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">山雾来客</a></h3>
+              <p class="card-desc">96 分钟剧场版，讲一只迷路的雾精在人类小镇停留三天。节奏偏慢，大量固定机位与环境音，适合大屏和耳机；追求强情节的观众可能会觉得闷。</p>
+              <div class="card-tags">
+                <span class="tag brand">剧场长片</span>
+                <span class="tag">雾精</span>
+                <span class="tag">慢节奏</span>
+              </div>
+              <div class="card-meta"><span>评分 8.1</span><span class="hot">讨论 1,480 条</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="no-result" id="noResult">没有匹配到条目，换个类型词试试，例如“定格”“水鬼”“器物”。</div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="block" id="updates" aria-labelledby="h-updates">
+        <div class="block-head">
+          <h2 id="h-updates">最新更新与动态</h2>
+          <span class="desc">2026 年 11 月第 4 周</span>
+        </div>
+        <div class="panel update-list">
+          <div class="update-item">
+            <span class="update-time">11-28</span>
+            <div><h4>雾岭灯守 · 导演剪辑版</h4><p>新增 4 分钟山林长镜头，结尾守灯人身份线索更明确</p></div>
+            <span class="update-type">新版本</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-27</span>
+            <div><h4>林间登记处 第 12 集</h4><p>第一季收官，登记处窗口关闭，片尾埋了第二季的形态变更伏笔</p></div>
+            <span class="update-type">剧集</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-26</span>
+            <div><h4>器物成精 · 门环篇</h4><p>第六支短片上线，单元完结，附 9 分钟幕后制作记录</p></div>
+            <span class="update-type">短片</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-25</span>
+            <div><h4>秋季志怪短片单元</h4><p>6 部作品集中上线，其中 3 部为混合纪实标注</p></div>
+            <span class="update-type">专题</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-24</span>
+            <div><h4>纸偶狐嫁 · 制作特辑</h4><p>公开纸偶关节结构与宣纸染色流程，含分镜手稿扫描件</p></div>
+            <span class="update-type">幕后</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-23</span>
+            <div><h4>水鬼考 · 第三河段补录</h4><p>新增两个村落的访谈片段，替换原片中音质较差的一段</p></div>
+            <span class="update-type">修订</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-22</span>
+            <div><h4>创作者访谈 · 定格组</h4><p>三位纸偶与黏土作者对谈，主题是“如何让精怪动得像非人”</p></div>
+            <span class="update-type">访谈</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-21</span>
+            <div><h4>新人试作 · 夜行灯</h4><p>学生作品上线，7 分钟，用剪影表现提灯精的夜巡路线</p></div>
+            <span class="update-type">试作</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-20</span>
+            <div><h4>精灵剧场版 · 山雾来客</h4><p>上线杜比环境音版本，雾中脚步声定位更清晰</p></div>
+            <span class="update-type">音轨</span>
+          </div>
+          <div class="update-item">
+            <span class="update-time">11-19</span>
+            <div><h4>设定考据 · 狐嫁路线图</h4><p>整理北方狐嫁传说中的七条常见行进路线与对应禁忌</p></div>
+            <span class="update-type">考据</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="block" id="cats" aria-labelledby="h-cats">
+        <div class="block-head">
+          <h2 id="h-cats">按类型进入</h2>
+          <span class="desc">8 个常用分类</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#featured"><b>妖精动画</b><span>系列剧集与角色成长线</span></a>
+          <a class="cat" href="#featured"><b>志怪短片</b><span>8—25 分钟完整事件</span></a>
+          <a class="cat" href="#featured"><b>民俗影像</b><span>田野记录与地方传说</span></a>
+          <a class="cat" href="#featured"><b>定格与手作</b><span>纸偶、黏土、木偶</span></a>
+          <a class="cat" href="#featured"><b>精灵剧场版</b><span>60 分钟以上长片</span></a>
+          <a class="cat" href="#featured"><b>器物成精</b><span>物久生灵的规则故事</span></a>
+          <a class="cat" href="#comments"><b>创作者访谈</b><span>制作流程与判断标准</span></a>
+          <a class="cat" href="#deep"><b>设定考据</b><span>精怪规则与地域差异</span></a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="block" id="deep" aria-labelledby="h-deep">
+        <div class="block-head">
+          <h2 id="h-deep">深度解析：四条支流怎么区分</h2>
+        </div>
+        <div class="panel deep">
+          <p>同样讲精怪，不同支流的创作逻辑差异很大。分不清类型，很容易用看剧集的预期去点开一支短片，然后觉得“什么都没讲完”。下面按三个维度拆开说。</p>
+
+          <h3>篇幅决定了精怪被塑造的方式</h3>
+          <p>系列动画有足够时长让精怪拥有名字、习惯和关系，观众记住的是角色；短片没有这个空间，它通常只塑造一条规则或一个场景，精怪更像环境的一部分。因此看短片时，判断标准不是“角色讨不讨喜”，而是“这个设定立不立得住”。</p>
+          <ul>
+            <li>系列动画：看角色弧线与世界观一致性，单集可以平淡，整体要有推进。</li>
+            <li>志怪短片：看规则是否自洽，结尾是否收得住，20 分钟内讲清一件事就算完成。</li>
+            <li>剧场版：看视听设计是否撑得起长度，节奏慢不等于没内容，但需要有环境信息支撑。</li>
+          </ul>
+
+          <h3>虚构与纪实的混合程度</h3>
+          <p>民俗影像与虚构作品的差别，不只是有没有剧本。真正影响观看体验的是“谁在讲述”。访谈、现场声、未经调度的环境都属于纪实语汇；一旦加入摆拍段落或虚构旁白，就进入混合形态。这类作品并非不可信，而是需要观众自己分辨哪部分是记录、哪部分是再创作。</p>
+          <div class="compare">
+            <div><b>纯纪实</b>以受访者原声与现场画面为主，创作者不介入叙事，适合想了解传说原貌的观众。</div>
+            <div><b>混合纪实</b>保留田野素材，但加入虚构段落或重演镜头，观感更接近散文，需要留意标注。</div>
+          </div>
+
+          <h3>制作材料带来的质感差异</h3>
+          <p>定格与手作是一个容易被忽略但辨识度极高的方向。纸偶、黏土、木偶的材质本身就会限制动作幅度，创作者往往用这一点制造“非人感”——动作略滞、关节分明、光影有实体边缘。这和数字动画追求的流畅是两种审美，不能简单比画质。</p>
+          <ul>
+            <li>纸偶：适合表现薄、轻、易碎的精怪，光源从背后打时质感最好。</li>
+            <li>黏土：适合表现变形与融化，常用来做形态不稳定的精怪。</li>
+            <li>木偶：关节感强，适合有仪式感或机械感的角色设定。</li>
+          </ul>
+          <p>理解了这些差异，再回到妖精仓库的条目列表，你会更容易判断一部作品是想让你“陪着角色走一段”，还是想让你“在二十分钟里被一个设定击中”。两种目标都成立，只是不该用同一把尺子量。</p>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="block" id="guide" aria-labelledby="h-guide">
+        <div class="block-head">
+          <h2 id="h-guide">观看顺序与投入判断</h2>
+          <span class="desc">第一次接触可按此路径</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h4>先看一支 15 分钟左右的志怪短片</h4>
+            <p>成本最低，能快速判断自己是否接受这类叙事节奏。推荐从《雾岭灯守》或《器物成精》任一支开始。</p>
+          </div>
+          <div class="step">
+            <h4>再决定要不要进入系列动画</h4>
+            <p>如果你更在意角色关系而非单次怪谈体验，转去《林间登记处》，用前三集判断世界观是否对味。</p>
+          </div>
+          <div class="step">
+            <h4>用剧场版测试大屏耐受度</h4>
+            <p>《山雾来客》节奏慢，建议在安静环境一次看完。中途暂停会打断它对空间距离的铺垫。</p>
+          </div>
+          <div class="step">
+            <h4>最后补民俗影像与考据</h4>
+            <p>《水鬼考》这类纪实内容放在后面看更合适，先有虚构作品的印象，再对照真实传说的差异会更有意思。</p>
+          </div>
+        </div>
+        <p class="section-lead" style="margin-top:14px">判断一部妖精作品值不值得投入时间，可以看三点：设定规则是否在前三分之一讲清；精怪的行为是否有内在逻辑而非随机吓人；结尾是否回应了开头抛出的问题。三点中满足两点，通常不会浪费时间。</p>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="block" id="faq" aria-labelledby="h-faq">
+        <div class="block-head">
+          <h2 id="h-faq">常见问题</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>妖精题材的短片一般多久更新一次？</summary>
+            <p class="ans">没有统一节奏。独立短片多集中在春秋两季上线，秋季档更密集，通常一次放出 4—8 支。系列动画按周更或双周更，剧场版则往往间隔半年以上。妖精仓库会在更新清单里标注每条的日期与类型。</p>
+          </details>
+          <details>
+            <summary>志怪短片和民俗影像有什么区别？</summary>
+            <p class="ans">志怪短片是虚构创作，有剧本和表演，目标是把一个精怪事件讲完整；民俗影像以访谈和现场记录为主，目标是呈现传说在现实中的样子。两者都可能出现精怪，但一个是讲故事，一个是记录讲法。</p>
+          </details>
+          <details>
+            <summary>第一次接触，从哪一部开始看比较好？</summary>
+            <p class="ans">建议从单集短片入手，篇幅短、试错成本低。《雾岭灯守》适合喜欢氛围的观众，《器物成精》适合喜欢规则设定的观众。看完再决定是否进入系列动画。</p>
+          </details>
+          <details>
+            <summary>怎么判断一部妖精作品是不是“只靠造型”？</summary>
+            <p class="ans">看前十分钟有没有交代精怪的行为限制。只靠造型的作品通常把精怪当作视觉奇观，规则模糊、行为随机；规则清楚的作品会告诉你它怕什么、守什么、为什么出现，后续情节也围绕这些限制展开。</p>
+          </details>
+          <details>
+            <summary>定格动画里的精怪为什么看起来更“不像人”？</summary>
+            <p class="ans">因为纸偶、黏土、木偶的动作受材质限制，关节分明、幅度有限，反而制造出一种非人的迟钝感。这不是技术缺陷，很多创作者会刻意放大这种质感，让精怪与人类角色在运动方式上区分开。</p>
+          </details>
+          <details>
+            <summary>混合纪实的作品能当资料引用吗？</summary>
+            <p class="ans">需要谨慎。混合纪实保留了真实访谈，但也加入了虚构或重演段落，两者在画面上未必明显区分。如果要引用其中的传说内容，建议先看片尾说明或制作特辑，确认哪部分是原始素材。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="block" id="comments" aria-labelledby="h-comments">
+        <div class="block-head">
+          <h2 id="h-comments">观众评论</h2>
+          <span class="desc">近 7 日 18 条精选</span>
+        </div>
+        <div class="comment-list">
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#3f8a78">林</span><b>林间拾灯</b><span class="time">2 小时前</span></div><p>《雾岭灯守》结尾那个没点着的第八盏灯，看了两遍才反应过来是什么意思。这种不解释的处理现在很少见了。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c2683a">纸</span><b>纸鸢不飞</b><span class="time">4 小时前</span></div><p>《纸偶狐嫁》的纸偶关节特写太好了，宣纸透光那一段反复拖回去看。制作特辑里说染了七遍，难怪颜色那么沉。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#2f6b5e">登</span><b>登记处常客</b><span class="time">6 小时前</span></div><p>《林间登记处》第 12 集收得有点急，窗口关闭的动机没讲透。但前面十一集的日常感是真的舒服，希望第二季补上。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#b78a2c">河</span><b>河埠头老陈</b><span class="time">8 小时前</span></div><p>《水鬼考》里第三河段那个说法我小时候也听过，但版本不太一样。这种地域差异挺有意思，可惜片里没展开比较。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#5c7a99">器</span><b>器物收藏癖</b><span class="time">10 小时前</span></div><p>《器物成精》六支里最喜欢门环篇，把敲门的次数当成语言来用，设定很聪明。陶罐篇稍微弱一点，规则有点含糊。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#7a5c99">雾</span><b>雾中散步</b><span class="time">12 小时前</span></div><p>《山雾来客》我是在家看的，可能确实需要影院。前半段有点撑不住，但雾精消失那场戏值回票价。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#3f8a78">剪</span><b>剪影爱好者</b><span class="time">昨天</span></div><p>新人试作《夜行灯》只有 7 分钟，但提灯路线画得很清楚，剪影层次比一些正式作品还好。希望作者继续做。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c2683a">山</span><b>山腰小屋</b><span class="time">昨天</span></div><p>不太同意把《雾岭灯守》归到恐怖向，它更像民俗观察。吓人的地方其实很少，主要是那种“少一盏就有人迷路”的规矩感。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#2f6b5e">考</span><b>考据强迫症</b><span class="time">昨天</span></div><p>狐嫁路线图那篇整理得不错，七条路线里我老家那条禁忌写反了，但整体框架是对的，比零散搜资料省事。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#5c7a99">夜</span><b>夜航船</b><span class="time">2 天前</span></div><p>混合纪实那几部标注得挺清楚，至少看之前知道哪部分不是原始素材。这点比很多平台做得明白。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#7a5c99">黏</span><b>黏土手作人</b><span class="time">2 天前</span></div><p>作为做黏土的，看到《器物成精》里铜锁篇的融化变形，第一反应是“这得拍多少帧”。技术流观众会比较满足。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#b78a2c">慢</span><b>慢速播放</b><span class="time">3 天前</span></div><p>整体选片口味偏静，动作场面几乎没有。喜欢热闹的可能不适应，但对我这种睡前看片的人来说刚好。</p></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="block" id="news" aria-labelledby="h-news">
+        <div class="block-head">
+          <h2 id="h-news">相关资讯</h2>
+        </div>
+        <div class="news-list">
+          <article class="news">
+            <img src="https://picsum.photos/seed/yaojing-news01/600/400" width="600" height="400" loading="lazy" alt="秋季志怪短片单元上线公告配图">
+            <div>
+              <div class="date">2026-11-25</div>
+              <h4><a href="#news">秋季志怪短片单元上线 6 部</a></h4>
+              <p>其中 3 部标注为混合纪实，题材覆盖器物成精、山林守灵与河段禁忌。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/yaojing-news02/600/400" width="600" height="400" loading="lazy" alt="定格动画工作坊开放报名现场配图">
+            <div>
+              <div class="date">2026-11-22</div>
+              <h4><a href="#news">纸偶定格工作坊开放 40 个名额</a></h4>
+              <p>面向零基础，两天课程覆盖纸偶关节制作与逐帧拍摄，报名需提交一段 10 秒试拍。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/yaojing-news03/600/400" width="600" height="400" loading="lazy" alt="精灵剧场版环境音版本上线配图">
+            <div>
+              <div class="date">2026-11-20</div>
+              <h4><a href="#news">《山雾来客》上线环境音版本</a></h4>
+              <p>重制了雾中脚步与远处水声的定位，建议使用耳机或双声道设备观看。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/yaojing-news04/600/400" width="600" height="400" loading="lazy" alt="狐嫁传说路线考据整理发布配图">
+            <div>
+              <div class="date">2026-11-19</div>
+              <h4><a href="#news">狐嫁传说七条路线考据整理发布</a></h4>
+              <p>按地域汇总行进路线、回避时辰与对应禁忌，附原访谈音频片段的时间码索引。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/yaojing-news05/600/400" width="600" height="400" loading="lazy" alt="妖精动画系列续订消息配图">
+            <div>
+              <div class="date">2026-11-17</div>
+              <h4><a href="#news">《林间登记处》确认续订第二季</a></h4>
+              <p>制作方表示第二季会扩展形态变更规则，登记处之外的栖息地也将首次出现。</p>
+            </div>
+          </article>
+          <article class="news">
+            <img src="https://picsum.photos/seed/yaojing-news06/600/400" width="600" height="400" loading="lazy" alt="水鬼考补录片段上线配图">
+            <div>
+              <div class="date">2026-11-14</div>
+              <h4><a href="#news">《水鬼考》第三河段补录上线</a></h4>
+              <p>新增两个村落访谈，替换原片中音质受损片段，时长增加 6 分钟。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="block" id="reco" aria-labelledby="h-reco">
+        <div class="block-head">
+          <h2 id="h-reco">延伸方向与相关条目</h2>
+        </div>
+        <div class="reco-tags">
+          <a href="#featured">山林守灵题材</a>
+          <a href="#featured">器物成精规则</a>
+          <a href="#featured">狐嫁传说变体</a>
+          <a href="#featured">纸偶关节工艺</a>
+          <a href="#featured">水鬼禁忌地域差异</a>
+          <a href="#deep">混合纪实辨识方法</a>
+          <a href="#guide">短片与剧集预期差异</a>
+          <a href="#faq">精怪行为限制设定</a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：榜单 + 时间线 -->
+      <section class="block" id="rank" aria-labelledby="h-rank">
+        <div class="block-head">
+          <h2 id="h-rank">本周条目热度榜</h2>
+          <span class="desc">按收藏与完播综合</span>
+        </div>
+        <div class="panel rank">
+          <div class="rank-item"><span class="rank-no">1</span><b>纸偶狐嫁</b><span>收藏 3,006</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><b>雾岭灯守（剪辑版）</b><span>收藏 2,140</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><b>林间登记处 第 12 集</b><span>追番 4.8 万</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><b>器物成精 · 门环篇</b><span>完播 76%</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><b>水鬼考（补录版）</b><span>长评 216</span></div>
+          <div class="rank-item"><span class="rank-no">6</span><b>山雾来客 环境音版</b><span>讨论 1,480</span></div>
+        </div>
+      </section>
+
+      <section class="block" id="timeline" aria-labelledby="h-timeline">
+        <div class="block-head">
+          <h2 id="h-timeline">年度条目时间线</h2>
+        </div>
+        <div class="panel timeline">
+          <div class="tl-item"><b>2026 · 11</b><h4>秋季志怪短片单元</h4><p>6 部集中上线，混合纪实首次单独标注</p></div>
+          <div class="tl-item"><b>2026 · 09</b><h4>器物成精单元启动</h4><p>每月一支，共六支，共用“物久生灵”规则</p></div>
+          <div class="tl-item"><b>2026 · 07</b><h4>林间登记处 首播</h4><p>12 集系列动画，日常窗口剧结构</p></div>
+          <div class="tl-item"><b>2026 · 05</b><h4>纸偶狐嫁 完成</h4><p>4,100 帧定格，宣纸与竹篾手工制作</p></div>
+          <div class="tl-item"><b>2026 · 03</b><h4>水鬼考 田野拍摄启动</h4><p>沿三条河流走访十二个村落</p></div>
+        </div>
+      </section>
+
+    </div><!-- /main-col -->
+
+    <!-- 右侧辅助栏 -->
+    <aside class="side" aria-label="辅助信息">
+      <div class="side-box">
+        <div class="side-title">本周热榜</div>
+        <div class="side-body">
+          <ul class="hot-list">
+            <li><span class="n">01</span><a href="#featured">纸偶狐嫁</a></li>
+            <li><span class="n">02</span><a href="#featured">雾岭灯守</a></li>
+            <li><span class="n">03</span><a href="#featured">林间登记处</a></li>
+            <li><span class="n">04</span><a href="#featured">器物成精</a></li>
+            <li><span class="n">05</span><a href="#featured">水鬼考</a></li>
+            <li><span class="n">06</span><a href="#featured">山雾来客</a></li>
+            <li><span class="n">07</span><a href="#featured">夜行灯</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="side-box">
+        <div class="side-title">更新节奏</div>
+        <div class="side-body">
+          <p class="side-note">条目每周二、周五晚更新。短片单元集中在春秋两季，系列动画按周更，剧场版视制作进度不定期上线。</p>
+        </div>
+      </div>
+      <div class="side-box">
+        <div class="side-title">目录</div>
+        <div class="side-body">
+          <ul class="channel-nav">
+            <li><a href="#overview">领域概览</a></li>
+            <li><a href="#deep">深度解析</a></li>
+            <li><a href="#guide">观看指南</a></li>
+            <li><a href="#faq">常见问题</a></li>
+            <li><a href="#rank">热度榜</a></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /portal -->
+</main>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-main">
+    <div class="foot-brand">
+      <span class="brand-text">妖精仓库</span>
+      <p>以条目化方式整理妖精题材影像，覆盖妖精动画、志怪短片、民俗记录与定格手作，帮助观众按类型与观看门槛挑选内容。</p>
+    </div>
+    <div class="foot-col">
+      <h4>内容类型</h4>
+      <ul>
+        <li><a href="#cats">妖精动画</a></li>
+        <li><a href="#cats">志怪短片</a></li>
+        <li><a href="#cats">民俗影像</a></li>
+        <li><a href="#cats">定格与手作</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>浏览入口</h4>
+      <ul>
+        <li><a href="#featured">精选条目</a></li>
+        <li><a href="#updates">最新更新</a></li>
+        <li><a href="#rank">热度榜</a></li>
+        <li><a href="#timeline">年度时间线</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>阅读与参考</h4>
+      <ul>
+        <li><a href="#deep">类型区分解析</a></li>
+        <li><a href="#guide">观看顺序建议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">相关资讯</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 妖精仓库 · 条目名称、评分与热度为示例数据，用于展示内容组织方式。</span>
+    <span>内容说明：本站为独立内容整理站，与所列作品制作方无隶属关系。</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-search]'));
+  var noResult = document.getElementById('noResult');
+  if(!input || !cards.length) return;
+
+  function apply(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var hay = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+      var hit = !q || hay.toLowerCase().indexOf(q) !== -1;
+      card.classList.toggle('is-hidden', !hit);
+      if(hit) shown++;
+    });
+    if(noResult) noResult.classList.toggle('show', shown === 0);
+  }
+  input.addEventListener('input', apply);
+  input.addEventListener('search', apply);
+})();
+</script>
+</body>
+              </html>
